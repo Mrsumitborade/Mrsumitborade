@@ -45,6 +45,13 @@ I work on data analysis projects with Python, from cleaning messy datasets to ex
 
 **Workflow** &nbsp; Git · GitHub · Google Colab
 
+## Contribution trail
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mrsumitborade/Mrsumitborade/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/Mrsumitborade/Mrsumitborade/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
 ---
 
 <sub>Learning by building, one project at a time.</sub>
