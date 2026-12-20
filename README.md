@@ -107,3 +107,12 @@ I'm interested in data engineering and data analytics opportunities.
 <img src="./assets/ninja/ninja-goodbye.svg" width="100%" alt="Ninja Dev waves goodbye." />
 
 **Thanks for visiting! Keep building, keep learning.**
+
+## 🎵 Ninja Dev Soundtrack
+
+<img src="./assets/soundtrack.svg" width="100%" alt="A spinning vinyl record for Ninja Dev's Karan Aujla soundtrack." />
+
+Choose a track to listen on the music platform.
+
+- [▶ Winning Speech — Karan Aujla & MXRCI](https://music.apple.com/us/song/1745062759)
+- [▶ Wavy — Karan Aujla](https://www.youtube.com/watch?v=XTp5jaRU3Ws)
