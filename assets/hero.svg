@@ -1,42 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-<title id="title">Sumit Borade</title>
-<desc id="desc">A dark teal and violet banner with animated data streams and large Sumit Borade lettering.</desc>
-<defs>
-  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08151d"/><stop offset="1" stop-color="#100d24"/></linearGradient>
-  <linearGradient id="name"><stop stop-color="#f3fffd"/><stop offset=".5" stop-color="#99f6e4"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
-  <linearGradient id="flow"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#5b4bb7" stop-opacity=".3"/><stop offset="1" stop-color="#5b4bb7" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a8c4d4" opacity=".12"/></pattern>
-  <clipPath id="frame"><rect width="1200" height="400" rx="24"/></clipPath>
-  <style>
-    .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;letter-spacing:3px}
-    .stream{stroke-dasharray:7 24;animation:flow 8s linear infinite}
-    .pulse{animation:pulse 4s ease-in-out infinite}
-    @keyframes flow{to{stroke-dashoffset:-310}}
-    @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
-    @media(prefers-reduced-motion:reduce){.stream,.pulse{animation:none}}
-  </style>
-</defs>
-<g clip-path="url(#frame)">
-  <rect width="1200" height="400" fill="url(#bg)"/>
-  <rect width="1200" height="400" fill="url(#grid)"/>
-  <ellipse cx="1000" cy="200" rx="400" ry="350" fill="url(#glow)"/>
-  <path d="M0 1H1200" stroke="url(#flow)" stroke-width="3"/>
-  <g fill="none" stroke="url(#flow)">
-    <path d="M770 102H846L910 166H1200 M790 298H852L916 234H1200 M885 0V90L980 185H1200 M950 400V312L1014 248H1200" opacity=".18" stroke-width="2"/>
-    <path class="stream" d="M770 102H846L910 166H1200 M790 298H852L916 234H1200 M885 0V90L980 185H1200 M950 400V312L1014 248H1200" opacity=".65" stroke-width="2"/>
-    <path d="M1000 118L1072 160V242L1000 284L928 242V160Z" fill="#111c30" stroke-width="1.5"/>
-    <path d="M1000 143L1050 172V230L1000 259L950 230V172Z" opacity=".3"/>
-  </g>
-  <text x="1000" y="218" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace,monospace" font-size="44" font-weight="700">SB</text>
-  <g fill="#5eead4" class="pulse"><circle cx="846" cy="102" r="4"/><circle cx="852" cy="298" r="4"/><circle cx="1072" cy="160" r="4"/></g>
-  <rect x="56" y="52" width="6" height="16" rx="3" fill="#5eead4"/>
-  <text x="77" y="65" class="mono" fill="#a0b7c8">WELCOME TO MY GITHUB</text>
-  <text x="52" y="171" fill="url(#name)" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="-2">SUMIT</text>
-  <text x="52" y="250" fill="url(#name)" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="-2">BORADE<tspan fill="#5eead4">.</tspan></text>
-  <path d="M56 280H126" stroke="#5eead4" stroke-width="3"/>
-  <text x="56" y="318" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#cfdae6">Exploring data. Building with Python.</text>
-  <text x="56" y="360" class="mono" fill="#8097ac">@MRSUMITBORADE</text>
-</g>
-<rect x=".5" y=".5" width="1199" height="399" rx="24" fill="none" stroke="#2a3c50"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<title>Sumit Borade — 01-orbit</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f20"/><stop offset="1" stop-color="#172348"/></linearGradient><linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#67e8f9" opacity=".08"/></pattern><style>
+@keyframes revolve { from { transform: rotate(0deg) } to { transform: rotate(360deg) } }
+.orbit { transform-origin: 980px 170px; animation: revolve 16s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .orbit { animation: none } }
+</style></defs>
+<rect width="1200" height="340" rx="18" fill="url(#bg)"/><rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="55" y="60" fill="#67e8f9" font-family="monospace" font-size="15" letter-spacing="3">MRSUMITBORADE</text>
+<text x="50" y="160" fill="url(#accent)" font-size="70" font-weight="800">SUMIT BORADE</text>
+<path d="M55 190h100" stroke="#67e8f9" stroke-width="3"/>
+<text x="55" y="232" fill="#e2e8f0" font-size="22" letter-spacing="2">ORBIT / DATA SYSTEMS</text>
+<text x="55" y="284" fill="#a9b6c9" font-size="15">Python · Analytics · Building projects</text>
+</g><g class="orbit" fill="none" stroke="url(#accent)"><ellipse cx="980" cy="170" rx="154" ry="53" transform="rotate(-23 980 170)" stroke-width="2"/><ellipse cx="980" cy="170" rx="127" ry="80" transform="rotate(28 980 170)" opacity=".45"/><circle cx="980" cy="170" r="66" stroke-width="2"/></g><circle cx="980" cy="170" r="56" fill="#142343"/><text x="980" y="185" text-anchor="middle" font-size="42" fill="#c4b5fd" font-weight="700">SB</text><g class="orbit"><circle cx="1103" cy="116" r="6" fill="#67e8f9"/></g></svg>
