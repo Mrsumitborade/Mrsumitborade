@@ -114,5 +114,5 @@ I'm interested in data engineering and data analytics opportunities.
 
 Choose a track to listen on the music platform.
 
-- [▶ Winning Speech — Karan Aujla & MXRCI](https://music.apple.com/us/song/1745062759)
-- [▶ Wavy — Karan Aujla](https://www.youtube.com/watch?v=XTp5jaRU3Ws)
+- [▶ Winning Speech — Karan Aujla & MXRCI](https://music.youtube.com/watch?v=0DS5jYQeiw0)
+- [▶ Wavy — Karan Aujla](https://music.youtube.com/watch?v=qlOwSBYKD6g)
