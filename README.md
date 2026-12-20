@@ -21,7 +21,19 @@ I'm Sumit Borade, an aspiring data engineer and Python developer. I'm learning P
 
 My hands-on projects use Python, Pandas, NumPy and statistical analysis. I'm exploring the wider data engineering stack listed above.
 
+## Data Pipeline
+
+<img src="./assets/pipeline.svg" width="100%" alt="Ninja Dev moves through ingest, clean, transform and analyze stages as data flows along the pipeline." />
+
 ## 🏆 Featured Missions
+
+<img src="./assets/mission-map.svg" width="100%" alt="Mission map of E-Commerce, Credit Risk and Safe Earth. Select a linked mission below." />
+
+<table><tr>
+<td width="33%"><a href="https://github.com/Mrsumitborade/Indian-Ecommerce-Transaction-Analysis"><img src="./assets/ecommerce.svg" alt="Mission 01: E-Commerce" /></a></td>
+<td width="33%"><a href="https://github.com/Mrsumitborade/EDA-analysis-"><img src="./assets/credit.svg" alt="Mission 02: Credit Risk" /></a></td>
+<td width="33%"><a href="https://github.com/Mrsumitborade/safe-earth-response"><img src="./assets/earth.svg" alt="Mission 03: Safe Earth" /></a></td>
+</tr></table>
 
 <img src="./assets/ninja/ninja-projects.svg" width="100%" alt="Ninja Dev runs to a treasure chest and opens it." />
 
@@ -33,6 +45,8 @@ My hands-on projects use Python, Pandas, NumPy and statistical analysis. I'm exp
 
 **Features** Cleaning and validation, exploratory charts, statistical analysis and reports covering 44 business questions.
 
+<a href="https://github.com/Mrsumitborade/Indian-Ecommerce-Transaction-Analysis"><img src="https://raw.githubusercontent.com/Mrsumitborade/Indian-Ecommerce-Transaction-Analysis/main/visualizations/graph_1.png" width="420" alt="Chart from the e-commerce analysis notebook" /></a>
+
 [Repository and documentation](https://github.com/Mrsumitborade/Indian-Ecommerce-Transaction-Analysis#readme)
 
 ### [Credit Risk Analysis](https://github.com/Mrsumitborade/EDA-analysis-)
@@ -42,6 +56,8 @@ My hands-on projects use Python, Pandas, NumPy and statistical analysis. I'm exp
 **Tools** Python, Pandas, NumPy, Seaborn, SciPy and Jupyter.
 
 **Features** Data cleaning, exploratory visualizations, previous-loan summaries and six statistical tests. The source datasets must be supplied separately.
+
+<a href="https://github.com/Mrsumitborade/EDA-analysis-"><img src="https://raw.githubusercontent.com/Mrsumitborade/EDA-analysis-/main/reports/key_drivers.png" width="420" alt="Key drivers chart from the credit risk analysis" /></a>
 
 [Repository and documentation](https://github.com/Mrsumitborade/EDA-analysis-#readme)
 
@@ -57,7 +73,15 @@ My hands-on projects use Python, Pandas, NumPy and statistical analysis. I'm exp
 
 My team contribution to [NestWorth](https://github.com/mann-kothari/NestWorth-ML-Hackathon/pull/8) covered exploratory analysis, target leakage checks and feature recommendations.
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## 📊 Ninja Dev's Coding Journey
+
+<img src="./assets/dashboard.svg" width="100%" alt="Public repository snapshot showing primary languages by repository count, December 2026." />
+
+Snapshot from GitHub repository metadata on 20 December 2026. Each repository counts once under its primary language.
+
+[View live GitHub activity](https://github.com/Mrsumitborade?tab=overview)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mrsumitborade/Mrsumitborade/output/github-contribution-grid-snake-dark.svg" />
@@ -65,6 +89,14 @@ My team contribution to [NestWorth](https://github.com/mann-kothari/NestWorth-ML
 </picture>
 
 [View my GitHub activity](https://github.com/Mrsumitborade)
+
+## Ninja Achievements
+
+- **E-Commerce capstone** — documented analysis of 2 million transactions across 44 business questions.
+- **Credit risk study** — six statistical tests and exploratory reports.
+- **Team contribution** — [merged NestWorth EDA pull request](https://github.com/mann-kothari/NestWorth-ML-Hackathon/pull/8).
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🤝 Join My Developer Network
 

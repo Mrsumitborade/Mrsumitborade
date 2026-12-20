@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-labelledby="title desc">
-<title id="title">Indian E-Commerce</title><desc id="desc">2M transactions. 44 business questions. RETURNS / DELIVERY / CUSTOMERS</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1721"/><stop offset="1" stop-color="#17132e"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#5eead4" opacity=".10"/></pattern></defs>
-<rect x=".5" y=".5" width="559" height="249" rx="16" fill="url(#bg)" stroke="#304255"/>
-<rect x="358" y="1" width="200" height="248" rx="16" fill="url(#dots)"/>
-<path d="M28 1h85" stroke="#5eead4" stroke-width="2"/>
-<text x="28" y="37" fill="#5eead4" font-family="Consolas,monospace" font-size="11" letter-spacing="1.5">01 / DATA ANALYSIS</text>
-<circle cx="449" cy="119" r="66" fill="#5eead4" opacity=".035"/>
-<g stroke="#5eead4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M411 101h76l-7 51h-62z M430 105V94a19 19 0 0 1 38 0v11"/><path d="M430 130h39"/></g>
-<text x="28" y="108" fill="#f1f7ff" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700">Indian E-Commerce</text>
-<text x="28" y="146" fill="#aabccc" font-family="Arial,Helvetica,sans-serif" font-size="13">2M transactions. 44 business questions.</text>
-<path d="M28 181h504" stroke="#2a3a4b"/>
-<text x="28" y="216" fill="#5eead4" font-family="Consolas,monospace" font-size="10" letter-spacing="1">RETURNS / DELIVERY / CUSTOMERS</text>
-<path d="M504 208h16m-6-6 6 6-6 6" stroke="#5eead4" stroke-width="1.5" fill="none"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="E-Commerce mission illustration"><title>E-Commerce mission illustration</title><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#3b7198" opacity=".22"/></pattern></defs><rect width="900" height="160" rx="14" fill="#0b182b"/><rect width="900" height="160" rx="14" fill="url(#g)"/><text x="24" y="30" font-family="Arial,sans-serif" font-size="14" fill="#60dcff">DATA ANALYSIS</text><text x="24" y="66" font-family="Arial,sans-serif" font-size="26" fill="#dcecff">E-Commerce</text><rect x="510" y="111" width="30" height="24" rx="5" fill="#2374a5"/><rect x="558" y="96" width="30" height="39" rx="5" fill="#31b4d5"/><rect x="606" y="104" width="30" height="31" rx="5" fill="#2374a5"/><rect x="654" y="80" width="30" height="55" rx="5" fill="#31b4d5"/><rect x="702" y="91" width="30" height="44" rx="5" fill="#2374a5"/><rect x="750" y="68" width="30" height="67" rx="5" fill="#31b4d5"/><g transform="translate(375 78) scale(1.1)"><g shape-rendering="crispEdges"><path d="M8 0h18v4h5v19h-4v5h5v10h-6v5h-8v-5h-5v5H5v-6H1V26h5v-4H2V7h6z" fill="#203554"/><path d="M5 8h24v4H5z M29 8h8v3h-8z M8 28h19v3H8z" fill="#43dfff"/><path d="M6 13h22v7H6z" fill="#e3b49a"/><path d="M10 14h4v5h-4z M20 14h4v5h-4z M5 21h24v4H5z" fill="#101b32"/></g></g></svg>
