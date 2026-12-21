@@ -1,6 +1,6 @@
 <img src="./assets/banners/hero.svg" width="100%" alt="Ninja Dev welcomes visitors to Sumit Borade's data engineering portfolio." />
 
-<img src="./assets/ninja/ninja-welcome.svg" width="100%" alt="Ninja Dev waves hello." />
+<img src="./assets/ninja/ninja-welcome.svg" width="100%" alt="Ninja Dev performs a somersault and backflip." />
 
 ### About me
 
